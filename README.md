@@ -13,4 +13,4 @@ python3 lean/audit.py --replay
 
 For a CPU check of integer placement, run `python3 sim/exchangeable_checks.py` with NumPy, SciPy, and a C++17 compiler. The results are written to `data/exchangeable_integer.csv`.
 
-The [MIT License](LICENSE) covers the code. Copyright in the manuscript and supplementary material is reserved by the author.
+The [MIT License](LICENSE) covers the code. Copyright in the manuscript and supplementary material is reserved by the authors.
